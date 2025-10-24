@@ -1,0 +1,73 @@
+html {
+    font-family: "Figtree";
+}
+
+body {
+    background-color: hsl(47, 88%, 63%);
+    height: 100vh;
+    display: flex;
+}
+
+div.container {
+    margin: auto;
+    background-color: white;
+    width:305px;
+    height:470px;
+    box-shadow: 10px 11px black;
+    border-radius: 18px;
+    padding: 20px;
+}
+
+
+div.blogCover {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+img.cover {
+    width: 100%;
+    height: 100%;
+    border-radius: 11px;
+}
+
+div.mainContent{
+    margin-bottom: 20px;
+}
+button.learning {
+    width: 76px;
+    height: 26px;
+    background-color: hsl(47, 88%, 63%);
+    border-radius: 5px;
+    border: none;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+p.text1 {
+    margin: auto;
+    font-size: 1.1em;
+    font-weight: 800;
+}
+p.date {
+    color: black;
+    font-size: 1em;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+h1 {
+    font-size: 1.5em;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+p.bodyCopy {
+    font-size: 1em;
+    font-weight: 500;
+    line-height: 1.5em;
+    color: hsl(0, 0%, 42%);
+}
+div.author {
+    display: inline-flex;
+}
+img.avatar{
+    float: left;
+    margin-right: 10px;
+}
